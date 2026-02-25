@@ -35,6 +35,7 @@ export default async function RootLayout({
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <GoogleAnalytics />
         <AnalyticsTrackers />
+        <p>teste</p>
         {children}
       </body>
     </html>
